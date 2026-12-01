@@ -7,9 +7,13 @@ La actualización **v0.1.4** incorpora los textos actuales de la historia princi
 
 ## Instalador automático de Windows (C#)
 
-[Descarga Instalador-V3-ES-CSharp-v0.1.4.exe](https://github.com/zephhhhhhh/danganronpa-v3-es/releases/download/v0.1.4/Instalador-V3-ES-CSharp-v0.1.4.exe). Versión para testers: puede haber textos sin traducir o fallos visuales; comunica los errores por Discord. Ábrelo, selecciona la carpeta que contiene `Dangan3Win.exe` y elige una de las dos modalidades. Descarga los paquetes publicados, verifica sus huellas SHA-256 e instala o actualiza el parche conservando las copias de recuperación. Para una instalación desde cero necesita hasta 1,35 GB de descarga y espacio adicional para las copias originales. La prueba automatizada cubre instalación, actualización, cambio de modalidad y protección de archivos modificados; la prueba en partida sigue pendiente.
+[Descarga Instalador-V3-ES-Automatico.exe](https://github.com/zephhhhhhh/danganronpa-v3-es/releases/download/v0.1.4/Instalador-V3-ES-Automatico.exe). Ábrelo, selecciona `Dangan3Win.exe` y elige una de las dos modalidades. Consulta el catálogo firmado del proyecto para instalar la versión vigente y verifica los paquetes antes de aplicarlos. Para recibir futuras actualizaciones, vuelve a abrir este mismo ejecutable.
 
-SHA-256 del instalador: `823aa4651311a9fed3217a034979388c979858650b24acf7a14c3bd07d7ead26`.
+**Versión para testers:** puede haber textos sin traducir o fallos visuales; comunica los errores por Discord. La prueba en partida sigue pendiente.
+
+Si tenías el instalador C# anterior, este cambio de ejecutable es necesario una sola vez: la versión anterior llevaba el catálogo fijo dentro. Los paquetes v0.1.4 publicados se conservan. Se ha comprobado la descarga pública del nuevo ejecutable y la consulta/verificación de su catálogo remoto; también instalación, repetición, recuperación y cambio de modalidad con archivos de prueba.
+
+SHA-256 del instalador automático: `d221a57c914098c72c40f2e68fa6b5eb1a4f85ae763dc7659e91a35c0168f7fb`.
 
 ## Instalación y actualización
 
