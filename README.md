@@ -9,7 +9,7 @@ La actualización **v0.1.4** incorpora los textos actuales de la historia princi
 
 [Descarga Instalador-V3-ES-v0.1.4.exe](https://github.com/zephhhhhhh/danganronpa-v3-es/releases/download/v0.1.4/Instalador-V3-ES-v0.1.4.exe). Ábrelo, selecciona la carpeta que contiene `Dangan3Win.exe` y elige una de las dos modalidades. Descarga los paquetes publicados, verifica sus huellas SHA-256 e instala o actualiza el parche conservando las copias de recuperación. Para una instalación desde cero necesita hasta 1,35 GB de descarga y espacio adicional para las copias originales. La prueba automatizada cubre instalación, actualización, cambio de modalidad y protección de archivos modificados; la prueba en partida sigue pendiente.
 
-SHA-256 del instalador: `e553ac5eece2e9d257c4c7987aa9e1946cdb95950bcac3ee8617d0feef620592`.
+SHA-256 del instalador: `10f3558a190e3de9197dfe4fea34b4be169b23fd16bde4f6a8df2d8ce6feeb93`.
 
 ## Instalación y actualización
 
