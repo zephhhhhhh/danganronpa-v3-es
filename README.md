@@ -5,11 +5,11 @@ Parche de traducción para la versión de Windows de *Danganronpa V3: Killing Ha
 La actualización **v0.1.4** incorpora los textos actuales de la historia principal, ajustes de coherencia y la excepción de «Kiyo». Es acumulativa y sirve para actualizar desde v0.1.0–v0.1.3. El actualizador se ha probado con las cuatro versiones y ambas modalidades; la comprobación en partida continúa pendiente. Incluye un JSON con 1.276 entradas únicas de la auditoría global, sin confundirlas con el total histórico de correcciones.
 
 
-## Instalador automático de Windows
+## Instalador automático de Windows (C#)
 
-[Descarga Instalador-V3-ES-v0.1.4.exe](https://github.com/zephhhhhhh/danganronpa-v3-es/releases/download/v0.1.4/Instalador-V3-ES-v0.1.4.exe). Ábrelo, selecciona la carpeta que contiene `Dangan3Win.exe` y elige una de las dos modalidades. Descarga los paquetes publicados, verifica sus huellas SHA-256 e instala o actualiza el parche conservando las copias de recuperación. Para una instalación desde cero necesita hasta 1,35 GB de descarga y espacio adicional para las copias originales. La prueba automatizada cubre instalación, actualización, cambio de modalidad y protección de archivos modificados; la prueba en partida sigue pendiente.
+[Descarga Instalador-V3-ES-CSharp-v0.1.4.exe](https://github.com/zephhhhhhh/danganronpa-v3-es/releases/download/v0.1.4/Instalador-V3-ES-CSharp-v0.1.4.exe). Versión para testers: puede haber textos sin traducir o fallos visuales; comunica los errores por Discord. Ábrelo, selecciona la carpeta que contiene `Dangan3Win.exe` y elige una de las dos modalidades. Descarga los paquetes publicados, verifica sus huellas SHA-256 e instala o actualiza el parche conservando las copias de recuperación. Para una instalación desde cero necesita hasta 1,35 GB de descarga y espacio adicional para las copias originales. La prueba automatizada cubre instalación, actualización, cambio de modalidad y protección de archivos modificados; la prueba en partida sigue pendiente.
 
-SHA-256 del instalador: `10f3558a190e3de9197dfe4fea34b4be169b23fd16bde4f6a8df2d8ce6feeb93`.
+SHA-256 del instalador: `823aa4651311a9fed3217a034979388c979858650b24acf7a14c3bd07d7ead26`.
 
 ## Instalación y actualización
 
