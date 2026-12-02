@@ -2,6 +2,8 @@
 
 Parche de traducción para la versión de Windows de *Danganronpa V3: Killing Harmony*. Requiere tener el juego instalado.
 
+La versión vigente es **[v0.1.5](https://github.com/zephhhhhhh/danganronpa-v3-es/releases/tag/v0.1.5)**. Añade los rótulos e introducciones de las ejecuciones de los capítulos 3–6, incluida Gokuhara, y sus nombres definitivos en la galería. Conserva el audio y las ejecuciones 1 y 2. El instalador automático enlazado abajo ya obtiene esta versión: vuelve a abrir el mismo ejecutable y selecciona la modalidad con gráficos y vídeos traducidos. Su consulta del catálogo v0.1.5 se ha verificado; la comprobación en partida queda pendiente.
+
 La actualización **v0.1.4** incorpora los textos actuales de la historia principal, ajustes de coherencia y la excepción de «Kiyo». Es acumulativa y sirve para actualizar desde v0.1.0–v0.1.3. El actualizador se ha probado con las cuatro versiones y ambas modalidades; la comprobación en partida continúa pendiente. Incluye un JSON con 1.276 entradas únicas de la auditoría global, sin confundirlas con el total histórico de correcciones.
 
 
@@ -15,7 +17,9 @@ Si tenías el instalador C# anterior, este cambio de ejecutable es necesario una
 
 SHA-256 del instalador automático: `d221a57c914098c72c40f2e68fa6b5eb1a4f85ae763dc7659e91a35c0168f7fb`.
 
-## Instalación y actualización
+## Instalación manual de la versión anterior (v0.1.4)
+
+Los bloques siguientes conservan la instalación manual de v0.1.4. Para recibir también v0.1.5, utiliza el instalador automático anterior.
 
 ### Instalación desde cero
 
